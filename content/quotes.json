@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:45:02.422Z",
+ "updatedAt": "2026-12-21T12:10:34.324Z",
  "count": 500,
  "items": [
   {
@@ -153,6 +153,16 @@
    "category": "乡村振兴"
   },
   {
+   "id": "q_1le3ayk",
+   "theme": "xiangcun",
+   "themeName": "乡村振兴",
+   "kind": "金句",
+   "text": "习近平主席明确指出，保护主义保护不出新产业、新就业，也保护不出竞争力",
+   "source": "人民网",
+   "url": "http://politics.people.com.cn/n1/2026/1217/c1001-40852769.html",
+   "category": "乡村振兴"
+  },
+  {
    "id": "q_88a3z3",
    "theme": "xiangcun",
    "themeName": "乡村振兴",
@@ -230,16 +240,6 @@
    "text": "这一“减量提质”的举措，既化解了武汉城市圈工业用地紧张的矛盾，又为武穴打造绿色建材产业集群注入了“源头活水”",
    "source": "湖北日报",
    "url": "http://news.cnhubei.com/content/2026-10/25/content_20252241.html",
-   "category": "乡村振兴"
-  },
-  {
-   "id": "q_1yp9pru",
-   "theme": "xiangcun",
-   "themeName": "乡村振兴",
-   "kind": "金句",
-   "text": "投资方面，高效推进地方政府债券发行使用，资金重点投向产业升级、科技创新、交通物流、保障性安居工程等领域",
-   "source": "湖北日报",
-   "url": "http://news.cnhubei.com/content/2026-10/25/content_20251945.html",
    "category": "乡村振兴"
   },
   {
@@ -513,6 +513,16 @@
    "category": "民生医疗"
   },
   {
+   "id": "q_e8mjt4",
+   "theme": "minsheng",
+   "themeName": "民生医疗",
+   "kind": "规范表述",
+   "text": "要能源通道受阻，冲击各国经济发展和社会民生，暴露出全球能源架构的脆弱性。",
+   "source": "人民网",
+   "url": "http://politics.people.com.cn/n1/2026/1217/c1001-40852769.html",
+   "category": "民生医疗"
+  },
+  {
    "id": "q_84psw1",
    "theme": "minsheng",
    "themeName": "民生医疗",
@@ -588,16 +598,6 @@
    "themeName": "民生医疗",
    "kind": "规范表述",
    "text": "推动干警主动报送新闻线索，由专业团队将法言法语转化为群众易懂的语言。",
-   "source": "湖北日报",
-   "url": "http://news.cnhubei.com/content/2026-11/06/content_20272052.html",
-   "category": "民生医疗"
-  },
-  {
-   "id": "q_1py55u8",
-   "theme": "minsheng",
-   "themeName": "民生医疗",
-   "kind": "规范表述",
-   "text": "提升了群众办事效率，也推动政务服务更加透明可感。",
    "source": "湖北日报",
    "url": "http://news.cnhubei.com/content/2026-11/06/content_20272052.html",
    "category": "民生医疗"
@@ -961,6 +961,26 @@
    "source": "湖北日报",
    "url": "http://news.cnhubei.com/content/2026-11/08/content_20274904.html",
    "category": "湖北地域发展"
+  },
+  {
+   "id": "q_1yp9pru",
+   "theme": "xiangcun",
+   "themeName": "乡村振兴",
+   "kind": "金句",
+   "text": "投资方面，高效推进地方政府债券发行使用，资金重点投向产业升级、科技创新、交通物流、保障性安居工程等领域",
+   "source": "湖北日报",
+   "url": "http://news.cnhubei.com/content/2026-10/25/content_20251945.html",
+   "category": "乡村振兴"
+  },
+  {
+   "id": "q_1py55u8",
+   "theme": "minsheng",
+   "themeName": "民生医疗",
+   "kind": "规范表述",
+   "text": "提升了群众办事效率，也推动政务服务更加透明可感。",
+   "source": "湖北日报",
+   "url": "http://news.cnhubei.com/content/2026-11/06/content_20272052.html",
+   "category": "民生医疗"
   },
   {
    "id": "q_8hzfhm",
@@ -4980,26 +5000,6 @@
    "text": "在省通信管理局，关志鸥听取全省通信网络建设、发展和治理情况介绍，察看互联网信息安全管理系统等应用",
    "source": "湖北日报",
    "url": "http://news.cnhubei.com/content/2026-08/06/content_20126081.html",
-   "category": "基层治理"
-  },
-  {
-   "id": "q_1m73gi1",
-   "theme": "jiceng",
-   "themeName": "基层治理",
-   "kind": "金句",
-   "text": "在武汉硚口皮子街，全新升级的“南洋1916”街区刚试营业，就收获了超高人气",
-   "source": "湖北日报",
-   "url": "http://news.cnhubei.com/content/2026-08/06/content_20125667.html",
-   "category": "基层治理"
-  },
-  {
-   "id": "q_19newvd",
-   "theme": "jiceng",
-   "themeName": "基层治理",
-   "kind": "金句",
-   "text": "正是这次“摸底”，让皮子街摸索出了第一条经验：分类施策，不搞“一刀切”",
-   "source": "湖北日报",
-   "url": "http://news.cnhubei.com/content/2026-08/06/content_20125667.html",
    "category": "基层治理"
   }
  ]

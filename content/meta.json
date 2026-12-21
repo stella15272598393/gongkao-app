@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-20T19:46:33.325Z",
- "updatedAtLocal": "2026/12/21 03:46:33",
- "todayNew": 1620,
+ "updatedAt": "2026-12-21T12:12:32.116Z",
+ "updatedAtLocal": "2026/12/21 20:12:32",
+ "todayNew": 1640,
  "totals": {
   "shizheng": 300,
   "qiushi": 150,
@@ -9,7 +9,7 @@
   "essays": 80,
   "quotes": 500,
   "morning": 60,
-  "susuan": 500
+  "susuan": 520
  },
  "dailyNew": {
   "2026-12-14": {
@@ -22,12 +22,12 @@
    "susuan": 20
   },
   "2026-12-21": {
-   "shizheng": 0,
-   "qiushi": 0,
+   "shizheng": 21,
+   "qiushi": 15,
    "renwu": 0,
-   "quotes": 0,
-   "essays": 1,
-   "morning": 2,
+   "quotes": 2,
+   "essays": 6,
+   "morning": 3,
    "susuan": 20
   }
  }
